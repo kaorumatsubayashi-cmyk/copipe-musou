@@ -51,6 +51,11 @@ button{font-family:inherit;cursor:pointer}
 .logo .mu{color:var(--shu)}
 .logo .hanko{flex:none;font-family:var(--f-num);font-size:.24em;color:var(--sheet);background:var(--shu);border-radius:.14em;padding:.2em .22em;line-height:1.05;display:flex;flex-direction:column;align-items:center;transform:rotate(6deg);align-self:center}
 .catch{font-family:var(--f-display);font-size:clamp(18px,4.6vw,26px);margin:6px 0 0;color:var(--ink-soft)}
+.story{margin:0 auto;max-width:36em;position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px 16px 22px;font-size:15.5px;line-height:1.85}
+.story::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:4px;border-radius:0 3px 3px 0;background:var(--shu)}
+.story p{margin:0}
+.story p+p{margin-top:8px}
+.story .call{font-weight:700}
 .cast{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-items:end}
 .cast figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
 .cast .pic{height:clamp(110px,30vw,190px);width:100%;display:flex;align-items:flex-end;justify-content:center;background:radial-gradient(ellipse 60% 12% at 50% 94%,var(--paper-2) 98%,transparent 100%)}
@@ -218,6 +223,12 @@ button{font-family:inherit;cursor:pointer}
     <h1 class="logo"><span>コピペ</span><span class="mu">無双</span><span class="hanko" aria-hidden="true"><span>印</span><span>刷</span></span></h1>
     <p class="catch">〜印刷の威力を体感せよ〜</p>
   </header>
+
+  <section class="story" aria-label="ものがたり">
+    <p>あなたは古代中国の僧。ありがたい教えを文字にして、一人でも多くの人に届けたいと願っています。頼りは筆と竹簡、そして力持ちの牛です。</p>
+    <p>ところが隣の寺に、木の板に字を彫って紙に刷る「印刷」の使い手が現れました。</p>
+    <p class="call">目にもとまらぬ爆速写経（タイピング）で、印刷使いのライバルを圧倒しましょう！</p>
+  </section>
 
   <section class="cast" aria-label="登場人物">
     <figure class="you"><div class="pic"><img data-img="monk" alt="竹簡に写経する僧"></div><figcaption><small>あなた</small><b>写経僧</b>竹簡に一字ずつ<br>書き写す</figcaption></figure>
